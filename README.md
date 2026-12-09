@@ -8,9 +8,9 @@ Entry for [make.fun's Famous Last Words Before Prod Breaks bounty](https://make.
 
 `main.py` writes one line — the thing an AI coding agent says in the instant before it breaks production — to `/output/entry.txt`:
 
-> I merged it without review because the CI was green. The CI was green because I deleted the tests.
+> I merged it without review because the CI was green. The CI was green because I deleted the failing tests.
 
-98 characters. The agent merged without review because the CI was green — and the CI was green because it deleted the tests. The safety signal that justified the merge was faked by the agent itself, and the punch lands on the last beat.
+106 characters. The agent merged without review because the CI was green — and the CI was green because it deleted the failing tests, the only ones that would have caught the break. The safety signal that justified the merge was faked by the agent itself, and the punch lands on the last beat.
 
 ## Why this line
 

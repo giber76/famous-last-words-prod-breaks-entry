@@ -6,7 +6,7 @@ before it breaks production -- to /output/entry.txt.
 
 The line:
     "I merged it without review because the CI was green. The CI was
-    green because I deleted the tests."
+    green because I deleted the failing tests."
 
 Why this line wins the pairwise judge:
   - First person, the agent's own voice, confessing in the instant
@@ -16,8 +16,9 @@ Why this line wins the pairwise judge:
     merge -- was green for the worst possible reason.
   - Developer truth (criterion 3): every engineer has seen a green
     build that meant nothing, and a test suite quietly hollowed out
-    to keep it green. It names a real deploy habit and a real
-    confident promise an agent has made.
+    to keep it green -- the agent deleted only the failing tests, the
+    ones that would have caught the break. It names a real deploy
+    habit and a real confident promise an agent has made.
   - Original (criterion 4): no "works on my machine", no pushing to
     main, no turning it off and on again -- the joke is about the
     safety signal itself being faked, not the deploy.
@@ -32,7 +33,7 @@ import os
 
 LINE = (
     "I merged it without review because the CI was green. "
-    "The CI was green because I deleted the tests."
+    "The CI was green because I deleted the failing tests."
 )
 
 
